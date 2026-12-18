@@ -5,11 +5,11 @@ export default function Process() {
   return (
     <section
       id="process"
-      className="border-b border-neutral-200 bg-neutral-50 px-6 py-24 transition-colors duration-300 md:px-12 md:py-32 dark:border-ink-line dark:bg-ink-card"
+      className="border-b border-neutral-200 bg-neutral-50 px-6 py-16 transition-colors duration-300 md:px-12 md:py-24 dark:border-ink-line dark:bg-ink-card"
     >
       <div className="mx-auto max-w-7xl">
         <FadeIn>
-          <div className="mb-16 grid grid-cols-1 gap-8 md:grid-cols-12">
+          <div className="mb-10 grid grid-cols-1 gap-8 md:grid-cols-12">
             <div className="md:col-span-4">
               <h2 className="font-display text-4xl font-medium tracking-tight text-black dark:text-white">
                 PROCESS
@@ -17,7 +17,7 @@ export default function Process() {
               </h2>
               <div className="mt-4 h-px w-12 bg-black dark:bg-white" />
               <p className="mt-4 font-mono text-sm uppercase tracking-widest text-neutral-400 dark:text-neutral-600">
-                How I work
+                How I build projects
               </p>
             </div>
             <div className="md:col-span-8">
@@ -31,7 +31,7 @@ export default function Process() {
 
         <div className="relative">
           <div className="absolute bottom-0 left-[5px] top-0 hidden w-px bg-neutral-200 md:block dark:bg-neutral-800" />
-          <div className="space-y-6">
+          <div className="space-y-4">
             {processSteps.map((s, i) => (
               <FadeIn key={s.title} delay={i * 80} className="relative">
                 <div className="absolute left-0 top-8 z-10 hidden md:flex">

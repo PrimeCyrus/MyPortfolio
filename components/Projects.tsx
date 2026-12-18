@@ -21,14 +21,14 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="relative overflow-hidden border-b border-neutral-200 bg-white px-6 py-24 transition-colors duration-300 md:px-12 md:py-32 dark:border-ink-line dark:bg-ink-bg"
+      className="relative overflow-hidden border-b border-neutral-200 bg-white px-6 py-16 transition-colors duration-300 md:px-12 md:py-24 dark:border-ink-line dark:bg-ink-bg"
     >
       <div className="mx-auto max-w-7xl">
         <FadeIn>
-          <div className="mb-16 grid grid-cols-1 gap-8 md:mb-20 md:grid-cols-12">
+          <div className="mb-10 grid grid-cols-1 gap-8 md:mb-14 md:grid-cols-12">
             <div className="md:col-span-5">
               <h2 className="font-display text-4xl font-medium tracking-tight text-black dark:text-white">
-                SELECTED WORK
+                SELECTED PROJECTS
                 <span className="text-neutral-300 dark:text-neutral-700">.</span>
               </h2>
               <div className="mt-4 h-px w-12 bg-black dark:bg-white" />
@@ -58,7 +58,7 @@ export default function Projects() {
           </div>
         </FadeIn>
 
-        <div className="grid grid-cols-1 gap-x-10 gap-y-16 md:grid-cols-2 md:gap-y-20 lg:gap-x-14">
+        <div className="grid grid-cols-1 gap-x-10 gap-y-10 md:grid-cols-2 md:gap-y-14 lg:gap-x-14">
           {cards.map((p, i) => (
             <FadeIn key={p.title} delay={(i % 2) * 120}>
               <article className="group flex h-full flex-col">
@@ -163,10 +163,10 @@ export default function Projects() {
           ))}
         </div>
 
-        <FadeIn className="mt-24 md:mt-32">
+        <FadeIn className="mt-14 md:mt-20">
           <div className="mb-6 flex items-end justify-between">
             <h3 className="font-display text-xl font-medium tracking-tight text-black dark:text-white">
-              More work
+              More projects
               <span className="text-neutral-300 dark:text-neutral-700">.</span>
             </h3>
             <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-600">

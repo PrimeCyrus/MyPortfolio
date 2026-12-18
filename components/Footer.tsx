@@ -7,7 +7,7 @@ export default function Footer() {
   return (
     <footer
       id="contact"
-      className="border-t border-neutral-900 bg-black px-6 py-20 text-white md:px-12 dark:border-neutral-800"
+      className="border-t border-neutral-900 bg-black px-6 py-14 text-white md:px-12 md:py-16 dark:border-neutral-800"
     >
       <div className="mx-auto max-w-7xl">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-12">
@@ -35,11 +35,6 @@ export default function Footer() {
                   {email}
                 </a>
               </li>
-              <li>
-                <a href="#services" className={link}>
-                  Services &amp; pricing
-                </a>
-              </li>
             </ul>
           </div>
 
@@ -64,7 +59,7 @@ export default function Footer() {
           <div className="md:col-span-2">
             <h4 className={heading}>Legal</h4>
             <p className="text-sm text-neutral-400">
-              © 2026 {profile.company}
+              © 2026 {profile.name}
             </p>
             <p className="mt-2 text-sm text-neutral-400">All Rights Reserved</p>
           </div>

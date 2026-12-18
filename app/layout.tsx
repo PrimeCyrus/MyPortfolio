@@ -15,8 +15,8 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Nezo Tetseo | Portfolio",
-  description: "Nezo Tetseo — Built 15+ projects solo in 3 years.",
+  title: "Cyrus | Portfolio",
+  description: "Cyrus — 2 years of experience, 40+ projects built and shipped.",
 };
 
 export default function RootLayout({

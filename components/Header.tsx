@@ -4,10 +4,7 @@ import { useEffect, useState } from "react";
 import { profile } from "@/lib/data";
 import { MailIcon, MoonIcon, SunIcon } from "./icons";
 
-const links = [
-  { label: "Projects", href: "#projects" },
-  { label: "Services", href: "#services" },
-];
+const links = [{ label: "Projects", href: "#projects" }];
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -34,9 +31,6 @@ export default function Header() {
           className="font-display text-xl font-bold uppercase tracking-tighter transition-opacity hover:opacity-60 dark:text-white"
         >
           {profile.name}
-          <span className="text-neutral-400 dark:text-neutral-600">
-            {" "}/ {profile.company}
-          </span>
         </a>
 
         <div className="flex items-center gap-4 md:gap-8">
@@ -58,7 +52,7 @@ export default function Header() {
             className="hidden items-center gap-2 bg-black px-4 py-2 font-mono text-xs uppercase tracking-widest text-white transition-opacity hover:opacity-80 md:flex dark:bg-white dark:text-black"
           >
             <MailIcon size={14} />
-            Say hi
+            Contact
           </a>
 
           <button
@@ -89,7 +83,7 @@ export default function Header() {
 
       {open && (
         <nav className="mt-3 border-t border-neutral-200 px-6 py-4 md:hidden dark:border-ink-line">
-          {[...links, { label: "Say hi", href: "#contact" }].map((l) => (
+          {[...links, { label: "Contact", href: "#contact" }].map((l) => (
             <a
               key={l.href}
               href={l.href}

@@ -179,132 +179,6 @@ body {
   background: currentColor;
 }
 
-.stat-card {
-  position: relative;
-  overflow: hidden;
-  border-radius: 12px;
-  border: 1px solid rgb(0 0 0 / 0.08);
-  padding: 24px;
-  transition:
-    border-color 0.3s ease,
-    transform 0.3s ease;
-}
-
-.dark .stat-card {
-  border-color: rgb(255 255 255 / 0.06);
-}
-
-.stat-card::before {
-  content: "";
-  position: absolute;
-  inset-inline: 0;
-  top: 0;
-  height: 2px;
-  opacity: 0;
-  background: linear-gradient(90deg, #0a0a0a, #888888);
-  transition: opacity 0.3s ease;
-}
-
-.dark .stat-card::before {
-  background: linear-gradient(90deg, #ffffff, #888888);
-}
-
-.stat-card:hover {
-  transform: translateY(-2px);
-  border-color: rgb(0 0 0 / 0.2);
-}
-
-.dark .stat-card:hover {
-  border-color: rgb(255 255 255 / 0.15);
-}
-
-.stat-card:hover::before {
-  opacity: 1;
-}
-
-/* ——— skills marquee ——— */
-
-@keyframes marquee-left {
-  to { transform: translateX(-50%); }
-}
-
-@keyframes marquee-right {
-  from { transform: translateX(-50%); }
-  to { transform: translateX(0); }
-}
-
-.marquee {
-  overflow: hidden;
-  -webkit-mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
-  mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
-}
-
-.marquee-track {
-  display: flex;
-  width: max-content;
-  animation: marquee-left 40s linear infinite;
-}
-
-.marquee-track.reverse {
-  animation: marquee-right 45s linear infinite;
-}
-
-.marquee:hover .marquee-track {
-  animation-play-state: paused;
-}
-
-.skill-card {
-  display: flex;
-  width: 110px;
-  margin-right: 20px;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  padding: 16px 0;
-}
-
-.skill-icon {
-  height: 36px;
-  width: 36px;
-  opacity: 0.45;
-  filter: grayscale(1) contrast(0.8);
-  transition:
-    filter 0.3s ease,
-    opacity 0.3s ease,
-    transform 0.3s ease;
-}
-
-.dark .skill-icon {
-  filter: grayscale(1) brightness(1.8) contrast(0.8);
-}
-
-.skill-name {
-  font-size: 12px;
-  font-weight: 500;
-  letter-spacing: 0.03em;
-  white-space: nowrap;
-  color: #999999;
-  transition: color 0.3s ease;
-}
-
-.dark .skill-name {
-  color: #555555;
-}
-
-.skill-card:hover .skill-icon {
-  opacity: 1;
-  filter: none;
-  transform: translateY(-3px) scale(1.1);
-}
-
-.skill-card:hover .skill-name {
-  color: #0a0a0a;
-}
-
-.dark .skill-card:hover .skill-name {
-  color: #ffffff;
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -313,8 +187,7 @@ body {
   .hero-glow-2,
   .avatar-ring,
   .cta-shine,
-  .scroll-dot,
-  .marquee-track {
+  .scroll-dot {
     animation: none;
   }
   .hero-in,

@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import { email, profile, socials } from "@/lib/data";
 import {
-  BuildingIcon,
   CalendarIcon,
   CopyIcon,
   GitHubIcon,
@@ -21,8 +20,7 @@ const socialIcons: Record<string, React.ReactNode> = {
 
 const heroStats = [
   { value: profile.experience, label: "Experience" },
-  { value: "15+", label: "Projects" },
-  { value: "20", label: "Tech stack" },
+  { value: "40+", label: "Projects" },
 ];
 
 function CodeLine({ n, children }: { n: number; children: React.ReactNode }) {
@@ -143,10 +141,6 @@ export default function Hero() {
                     <CalendarIcon size={12} />
                     {profile.experience}
                   </span>
-                  <span className="flex items-center gap-1.5 font-mono text-xs text-neutral-500">
-                    <BuildingIcon size={12} />
-                    {profile.company}
-                  </span>
                 </div>
               </div>
             </div>
@@ -158,19 +152,6 @@ export default function Hero() {
 
             <div className="hero-in" style={{ animationDelay: "150ms" }}>
               <h2 className="font-display text-4xl font-bold leading-[0.95] tracking-tighter text-black md:text-6xl lg:text-7xl dark:text-white">
-                {["Full", "Stack"].map((w, i) => (
-                  <span
-                    key={w}
-                    className="mr-[0.3em] inline-block overflow-hidden pb-[0.08em]"
-                  >
-                    <span
-                      className="hero-word"
-                      style={{ animationDelay: `${250 + i * 120}ms` }}
-                    >
-                      {w}
-                    </span>
-                  </span>
-                ))}
                 <span className="inline-block overflow-hidden pb-[0.08em] align-bottom">
                   <span
                     className={`inline-block transition-all duration-500 ease-in-out ${
@@ -244,9 +225,8 @@ export default function Hero() {
               style={{ animationDelay: "500ms" }}
             >
               <SlideButton href="#projects" primary>
-                View selected work
+                View selected projects
               </SlideButton>
-              <SlideButton href="#services">See services</SlideButton>
             </div>
           </div>
 
@@ -279,36 +259,23 @@ export default function Hero() {
                     {"  "}<Key>name</Key>: <Str>{profile.name}</Str>,
                   </CodeLine>
                   <CodeLine n={3}>
-                    {"  "}<Key>role</Key>: <Str>Full Stack Developer</Str>,
+                    {"  "}<Key>role</Key>: <Str>Agentic Developer</Str>,
                   </CodeLine>
                   <CodeLine n={4}>
-                    {"  "}<Key>company</Key>: <Str>{profile.company}</Str>,
-                  </CodeLine>
-                  <CodeLine n={5}>
                     {"  "}<Key>experience</Key>:{" "}
                     <span className="text-amber-600 dark:text-amber-400">
                       &quot;{profile.experience}&quot;
                     </span>
                     ,
                   </CodeLine>
-                  <CodeLine n={6}>
-                    {"  "}<Key>stack</Key>: [
-                  </CodeLine>
-                  {profile.stack.map((s, i) => (
-                    <CodeLine key={s} n={7 + i}>
-                      {"    "}<Str>{s}</Str>
-                      {i < profile.stack.length - 1 ? "," : ""}
-                    </CodeLine>
-                  ))}
-                  <CodeLine n={7 + profile.stack.length}>{"  "}],</CodeLine>
-                  <CodeLine n={8 + profile.stack.length}>
+                  <CodeLine n={5}>
                     {"  "}<Key>available</Key>:{" "}
                     <span className="text-blue-500">true</span>,
                   </CodeLine>
-                  <CodeLine n={9 + profile.stack.length}>{"};"}</CodeLine>
+                  <CodeLine n={6}>{"};"}</CodeLine>
                 </div>
               </div>
-              <div className="mt-px grid grid-cols-3 gap-px">
+              <div className="mt-px grid grid-cols-2 gap-px">
                 {heroStats.map((s) => (
                   <div
                     key={s.label}
