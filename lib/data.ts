@@ -11,16 +11,6 @@ export type Project = {
 
 export const featuredProjects: Project[] = [
   {
-    title: "AKI Auto Collage",
-    category: "Tool",
-    blurb:
-      "AI-powered Mobile Legends skin collage maker — screenshot recognition, custom layouts and 8K export.",
-    tags: ["Web App", "AI", "Gaming"],
-    url: "https://akiautocollage.in",
-    year: "2026",
-    image: "/akiautocollage.png",
-  },
-  {
     title: "IntelliStudy",
     category: "Productivity",
     blurb:
